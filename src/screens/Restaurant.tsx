@@ -195,7 +195,7 @@ export default function Restaurant() {
       current.some((item) => item.id === 11)
         ? current
         : [
-          { id: 11, name: "Birria (Today's Special)", description: "Slow-braised beef, consommé for dipping", price: 4.95, emoji: "🍲", category: "Tacos" as const, spicy: true },
+          { id: 11, name: "Birria (Today&apos;s Special)", description: "Slow-braised beef, consommé for dipping", price: 4.95, emoji: "🍲", category: "Tacos" as const, spicy: true },
           ...current,
         ],
     );
@@ -226,7 +226,7 @@ export default function Restaurant() {
             </RNHostView>
             <Column spacing={2}>
               <Text textStyle={{ fontSize: 22, fontWeight: "bold" }}>
-                Beto's Tacos
+                Beto&apos;s Tacos
               </Text>
               <Row spacing={4} alignment="center">
                 <Icon name={STAR} size={13} color="#FFB400" />
